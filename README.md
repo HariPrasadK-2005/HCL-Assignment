@@ -1,7 +1,7 @@
-# HCL Assessment – Core Java Checkpoint
+# HCL Assignment – Core Java Checkpoint
 
 ## About
-This repository contains my solutions to the HCL Core Java Checkpoint assessment, focusing on Object-Oriented Programming (OOP) concepts in Java.
+This repository contains my solutions to the HCL Core Java Checkpoint assignment, focusing on Object-Oriented Programming (OOP) concepts in Java.
 
 I completed 10 programming problems by implementing the required concepts and testing the solutions with different inputs.
 
