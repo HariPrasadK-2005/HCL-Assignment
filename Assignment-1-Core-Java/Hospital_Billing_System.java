@@ -68,7 +68,9 @@ public class Hospital_Billing_System {
             doctor = new Specialist();
         } else if(doctorType == 3){
             doctor = new EmergencyDoctor();
-        } 
+        } else {
+            throw new IllegalArgumentException("Invalid doctor type");
+        }
 
         System.out.println("Doctor Type: " + doctor.getDoctorType());
         System.out.printf("Consultation Charge: %.2f%n", doctor.consultationCharge);
