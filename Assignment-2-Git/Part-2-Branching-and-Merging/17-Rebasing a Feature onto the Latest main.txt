@@ -1,0 +1,21 @@
+ANSWER:
+
+Switch to the feature branch and rebase it onto the latest main:
+
+git switch feature/profile
+
+git rebase main
+
+
+Display the one-line commit history:
+
+git log --oneline --graph
+
+
+Switch to main and merge the feature branch using fast-forward:
+
+git switch main
+
+git merge --ff-only feature/profile
+
+git log --oneline --graph

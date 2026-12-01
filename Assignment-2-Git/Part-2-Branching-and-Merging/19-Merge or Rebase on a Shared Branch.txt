@@ -1,0 +1,18 @@
+ANSWER:
+
+Decision: Choose MERGE instead of REBASE.
+
+Justification:
+
+The feature/api branch is already shared by three developers. Rebasing would rewrite its commit 
+history and could cause problems for teammates who already have the original commits. Merging 
+brings the latest changes from main without rewriting existing commits.
+
+
+Git commands:
+
+git fetch origin
+
+git merge origin/main
+
+git push origin feature/api

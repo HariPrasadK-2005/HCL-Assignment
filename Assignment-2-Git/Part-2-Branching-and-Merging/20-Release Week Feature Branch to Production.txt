@@ -1,0 +1,62 @@
+ANSWER:
+
+Create and switch to the feature branch:
+
+git switch -c feature/invoice
+
+
+Add and commit the invoice feature:
+
+git add invoice.c
+
+git commit -m "Add invoice generation"
+
+
+Fetch the latest changes and merge origin/main into the feature branch:
+
+git fetch origin
+
+git merge origin/main
+
+
+Resolve the conflict in invoice.c by keeping both changes. Remove all conflict markers and save the file.
+
+
+Stage the resolved file and complete the merge:
+
+git add invoice.c
+
+git commit -m "Resolve invoice.c merge conflict"
+
+
+Push the feature branch to origin:
+
+git push -u origin feature/invoice
+
+
+Switch to main and merge the feature branch with a visible merge commit:
+
+git switch main
+
+git pull origin main
+
+git merge --no-ff -m "Merge invoice feature" feature/invoice
+
+
+Push main to origin:
+
+git push origin main
+
+
+Delete the feature branch locally and remotely:
+
+git branch -d feature/invoice
+
+git push origin --delete feature/invoice
+
+
+Verify the final status:
+
+git status
+
+git branch -a

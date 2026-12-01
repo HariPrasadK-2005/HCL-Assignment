@@ -1,0 +1,24 @@
+ANSWER:
+
+Start the merge and list the conflicted files:
+
+git merge feature/footer
+
+git status
+
+
+Final content of the conflicting line in index.html:
+
+<title>TechSoft Student Portal</title>
+
+
+Remove all conflict markers and save the file.
+
+
+Mark the file as resolved and complete the merge:
+
+git add index.html
+
+git commit -m "Resolve merge conflict in index.html"
+
+git status

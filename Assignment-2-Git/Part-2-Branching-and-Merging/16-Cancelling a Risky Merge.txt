@@ -1,0 +1,15 @@
+ANSWER:
+
+List only the files currently in conflict:
+
+git diff --name-only --diff-filter=U
+
+
+Cancel the merge and return the repository to its previous state:
+
+git merge --abort
+
+
+Verify that the working directory is clean:
+
+git status

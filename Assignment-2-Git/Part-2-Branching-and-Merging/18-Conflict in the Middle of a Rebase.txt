@@ -1,0 +1,19 @@
+ANSWER:
+
+Final content of the conflicting line in pricing.c:
+
+#define DISCOUNT_RATE 15
+
+
+Remove all conflict markers and save the file.
+
+
+Mark the conflict as resolved and continue the rebase:
+
+git add pricing.c
+
+git rebase --continue
+
+If Ishita decides to cancel the entire rebase and return to the state before it started:
+
+git rebase --abort
