@@ -42,7 +42,7 @@ I completed 10 programming problems by implementing the required concepts and te
 ## How to Run
 1. Clone this repository:
    ```bash
-   git clone https://github.com/HariPrasadK-2005/HCL-Assessment.git
+   git clone https://github.com/HariPrasadK-2005/HCL-Assignment.git
    ```
 2. Open the project folder.
 3. Compile a Java file:
