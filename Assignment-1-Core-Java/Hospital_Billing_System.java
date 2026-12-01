@@ -66,7 +66,7 @@ public class Hospital_Billing_System {
             doctor = new GeneralPhysician();
         } else if(doctorType == 2) {
             doctor = new Specialist();
-        } else{
+        } else if(doctorType == 3){
             doctor = new EmergencyDoctor();
         } 
 
