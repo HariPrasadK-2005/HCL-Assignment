@@ -1,0 +1,16 @@
+ANSWER:
+
+Git commands:
+
+git add login.css
+
+git commit --amend -m "Add login page"
+
+git log --oneline
+
+
+Explanation:
+
+The git commit --amend command modifies the most recent commit instead of creating a new commit. 
+It should not be used on a commit that has already been pushed to a shared branch because it 
+rewrites commit history and can cause problems for other team members.
