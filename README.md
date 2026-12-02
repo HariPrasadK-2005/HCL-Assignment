@@ -1,60 +1,77 @@
-# HCL Assignment – Core Java Checkpoint
+# HCL Assignment
 
-## About
-This repository contains my solutions to the HCL Core Java Checkpoint assignment, focusing on Object-Oriented Programming (OOP) concepts in Java.
+This repository contains the assignments I completed as part of my HCL training and practice.
 
-I completed 10 programming problems by implementing the required concepts and testing the solutions with different inputs.
+I have organized the work into three folders so that it is easy to understand and access each assignment.
 
-## Topics Covered
+## Repository Structure
+
+```text
+HCL-Assignment/
+│
+├── Assignment-1-Core-Java/
+│
+├── Assignment-2-Git/
+│
+├── Assignment-3-SQL/
+│
+├── .gitignore
+│
+└── README.md
+```
+
+## Assignments
+
+### 1. Core Java
+
+This folder contains Java programs that I practiced to improve my understanding of Core Java concepts and problem-solving.
+
+**Topics covered:**
+- Basic Java programming
+- Object-Oriented Programming (OOP)
 - Classes and Objects
-- Encapsulation
-- Inheritance
-- Polymorphism
-- Method Overriding
-- Method Overloading
-- Abstraction
-- Interfaces
-- Abstract Class
-- Runtime Polymorphism
-- Constructors
+- Inheritance and Polymorphism
+- Abstraction and Encapsulation
+- Exception Handling
+- Collections and other Java concepts
 
-## Problem List
+### 2. Git
 
-| No. | Problem Name | Concepts |
-|---|---|---|
-| 1 | Employee Salary Processing | Abstraction, Inheritance, Polymorphism |
-| 2 | Banking Account Management | Inheritance, Method Overriding |
-| 3 | Online Payment Processing | Interfaces, Polymorphism |
-| 4 | Vehicle Rental System | Inheritance, Method Overriding |
-| 5 | Employee Performance Bonus | Method Overloading, Overriding |
-| 6 | Food Delivery Order | Inheritance, Polymorphism |
-| 7 | Employee Access and Permission System | Interfaces, Polymorphism |
-| 8 | Online Course Fee Calculation | Abstraction, Inheritance |
-| 9 | Hospital Billing System | Abstraction, Method Overriding |
-| 10 | E-Commerce Product Pricing | Inheritance, Runtime Polymorphism |
+This folder contains the Git assignments that helped me understand how to manage projects and work with version control.
 
-## Technologies Used
+**Topics covered:**
+- Git basics and commands
+- Creating and managing repositories
+- Staging and committing changes
+- Branching and merging
+- Resolving merge conflicts
+- Working with GitHub
+
+### 3. SQL
+
+This folder contains 45 SQL practice questions divided into five parts.
+
+**Topics covered:**
+- CREATE TABLE
+- INSERT INTO
+- SELECT with WHERE, IN, BETWEEN and LIKE
+- UPDATE
+- INNER JOIN, LEFT JOIN and RIGHT JOIN
+- FULL JOIN equivalent in MySQL
+- GROUP BY and HAVING
+- COUNT(), SUM() and AVG()
+
+## Tools Used
+
 - Java
-- JDK
+- MySQL
+- Git
+- GitHub
 - Visual Studio Code
-- Git and GitHub
-
-## How to Run
-1. Clone this repository:
-   ```bash
-   git clone https://github.com/HariPrasadK-2005/HCL-Assignment.git
-   ```
-2. Open the project folder.
-3. Compile a Java file:
-   ```bash
-   javac FileName.java
-   ```
-4. Run the program:
-   ```bash
-   java ClassName
-   ```
-
-Replace `FileName` and `ClassName` with the appropriate Java filename and public class name.
 
 ## Purpose
-The purpose of this repository is to strengthen my Core Java programming skills and gain practical experience with Object-Oriented Programming concepts.
+
+The main purpose of this repository is to keep my assignment solutions organized and track my learning progress.
+
+I have tried to write and maintain the solutions in a simple and understandable way.
+
